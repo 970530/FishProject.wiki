@@ -6,5 +6,9 @@
 
 3. 页面标题显示内容 `$tp->assign('title','搜索');`
 
+4. 数据库操作使用`$DB`类 `$Db->query(）`   `$Db->insert(）`  ` $Db->update(）`  `$Db->delete(）`
+
+5. 操作数据库首先要使用 `$Base->table('tablename')` 获取表前缀
+
 
 
