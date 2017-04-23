@@ -4,7 +4,7 @@
 
 2. 系统内置Header，可以进行跳转 `Common::base_header（）` 例如`Common::base_header("Location:".$_lang['host']."member/bind\n");`
 
-3.页面标题显示内容 `$tp->assign('title','搜索');`
+3. 页面标题显示内容 `$tp->assign('title','搜索');`
 
 
 
